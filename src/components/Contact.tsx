@@ -53,14 +53,14 @@ export default function Contact() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="contact" className="relative px-6 py-24 overflow-hidden">
+    <section id="contact" className="relative px-5 py-14 sm:px-6 sm:py-16 md:py-24 overflow-hidden">
       <ContactDecorations />
 
       <SectionWrapper className="mx-auto max-w-3xl text-center">
         <span className="text-xs font-semibold uppercase tracking-widest text-primary">
           Contact
         </span>
-        <h2 className="mt-2 font-heading text-3xl font-bold text-text md:text-4xl">
+        <h2 className="mt-2 font-heading text-2xl font-bold text-text sm:text-3xl md:text-4xl">
           Let&apos;s Build Something Together
         </h2>
         <p className="mx-auto mt-3 max-w-md text-sm text-muted">
@@ -68,7 +68,7 @@ export default function Contact() {
         </p>
 
         <motion.div
-          className="mx-auto mt-10 grid max-w-lg gap-4 sm:grid-cols-2"
+          className="mx-auto mt-8 grid max-w-lg gap-3 sm:mt-10 sm:gap-4 sm:grid-cols-2"
           variants={shouldReduceMotion ? undefined : staggerContainer}
           initial={shouldReduceMotion ? undefined : "hidden"}
           whileInView={shouldReduceMotion ? undefined : "visible"}

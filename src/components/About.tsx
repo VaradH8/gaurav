@@ -11,19 +11,19 @@ export default function About() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="about" className="relative px-6 py-24">
+    <section id="about" className="relative px-5 py-14 sm:px-6 sm:py-16 md:py-24">
       <AboutDecorations />
       <SectionWrapper className="mx-auto max-w-4xl">
-        <div className="mb-12">
+        <div className="mb-8 sm:mb-12">
           <span className="text-xs font-semibold uppercase tracking-widest text-primary">
             About Me
           </span>
-          <h2 className="mt-2 font-heading text-3xl font-bold text-text md:text-4xl">
+          <h2 className="mt-2 font-heading text-2xl font-bold text-text sm:text-3xl md:text-4xl">
             A little about myself
           </h2>
         </div>
 
-        <div className="flex flex-col items-center gap-10 md:flex-row md:items-start">
+        <div className="flex flex-col items-center gap-6 sm:gap-10 md:flex-row md:items-start">
           {/* Avatar */}
           <motion.div
             variants={shouldReduceMotion ? undefined : fadeInLeft}

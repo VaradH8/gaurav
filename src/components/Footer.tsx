@@ -2,22 +2,22 @@ import { portfolio } from "@/data/portfolio";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border px-6 py-10">
-      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 sm:flex-row">
+    <footer className="border-t border-border px-5 py-8 sm:px-6 sm:py-10">
+      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 sm:flex-row sm:gap-6">
         <div className="flex items-center gap-3">
           <span className="font-heading text-xs font-bold uppercase tracking-[0.2em] text-text/40">
             GAURAV YADAV
           </span>
           <span className="text-text/10">|</span>
-          <p className="text-sm text-muted">{portfolio.meta.copyright}</p>
+          <p className="text-xs text-muted sm:text-sm">{portfolio.meta.copyright}</p>
         </div>
 
-        <div className="flex items-center gap-5">
+        <div className="flex items-center gap-2">
           <a
             href={portfolio.contact.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-muted transition-colors hover:text-primary"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-muted transition-colors hover:text-primary"
             aria-label="GitHub profile"
           >
             <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
@@ -28,7 +28,7 @@ export default function Footer() {
             href={portfolio.contact.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-muted transition-colors hover:text-primary"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-muted transition-colors hover:text-primary"
             aria-label="LinkedIn profile"
           >
             <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">

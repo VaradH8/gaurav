@@ -54,7 +54,7 @@ export default function Hero() {
   const item = shouldReduceMotion ? undefined : heroTextReveal;
 
   return (
-    <section className="relative overflow-hidden px-6 py-28 md:py-40">
+    <section className="relative overflow-hidden px-5 py-16 sm:px-6 md:py-28 lg:py-40">
       <HeroDecorations />
 
       <motion.div
@@ -72,7 +72,7 @@ export default function Hero() {
 
         <motion.h1
           variants={item}
-          className="mt-8 font-heading text-5xl font-bold tracking-tight text-text sm:text-6xl md:text-7xl"
+          className="mt-6 font-heading text-3xl font-bold tracking-tight text-text sm:text-5xl md:text-6xl lg:text-7xl"
         >
           {shouldReduceMotion ? (
             <>Hi, I&apos;m <span className="gradient-text">{name}</span></>
@@ -88,20 +88,20 @@ export default function Hero() {
 
         <motion.p
           variants={item}
-          className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-muted md:text-xl"
+          className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted sm:mt-6 md:text-lg lg:text-xl"
         >
           {tagline}
         </motion.p>
 
         <motion.div
           variants={item}
-          className="mt-10 flex flex-wrap items-center justify-center gap-4"
+          className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:mt-10 sm:gap-4"
         >
           <a
             href={resumePath}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 active:translate-y-0"
+            className="group inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 active:translate-y-0 sm:px-7 sm:py-3.5"
           >
             Download Resume
             <svg className="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -113,7 +113,7 @@ export default function Hero() {
               const el = document.getElementById("contact");
               if (el) el.scrollIntoView({ behavior: "smooth" });
             }}
-            className="inline-flex items-center gap-2 rounded-xl border-2 border-primary/30 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:border-primary hover:bg-primary hover:text-white hover:-translate-y-0.5 active:translate-y-0"
+            className="inline-flex items-center gap-2 rounded-xl border-2 border-primary/30 px-5 py-3 text-sm font-semibold text-primary transition-all hover:border-primary hover:bg-primary hover:text-white hover:-translate-y-0.5 active:translate-y-0 sm:px-7 sm:py-3.5"
           >
             Get In Touch
           </button>

@@ -102,7 +102,7 @@ export default function Navbar() {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden rounded-lg p-2 text-muted hover:text-text transition-colors"
+          className="md:hidden flex h-11 w-11 items-center justify-center rounded-lg text-muted hover:text-text transition-colors"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileMenuOpen}
