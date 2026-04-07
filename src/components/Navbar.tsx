@@ -40,10 +40,13 @@ export default function Navbar() {
   }, []);
 
   function handleNavClick(href: string) {
-    setMobileMenuOpen(false);
     const id = href.replace("#", "");
     const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+    setMobileMenuOpen(false);
+    // Delay scroll so the menu collapse doesn't block it
+    setTimeout(() => {
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }, 100);
   }
 
   return (
